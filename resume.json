@@ -1,0 +1,34 @@
+{
+  "skills": [
+    "Java",
+    "SQL",
+    "Data Structures & Algorithms (DSA)",
+    "OOPS",
+    "DBMS",
+    "Advanced Java (JDBC, Servlet, JSP, Hibernate, Collections, Multithreading, Exception Handling)",
+    "Spring Boot (MVC cycle - DTO, Entity, Controller, Service, Repository; REST APIs; Thymeleaf)",
+    "HTML, CSS, JavaScript, Bootstrap",
+    "Git, GitHub, VS Code, Spring Tool Suite"
+  ],
+  "projects": [
+    "Student Result Management System - A Spring Boot project with MVC architecture, DTO mapping, REST APIs, and Thymeleaf integration"
+  ],
+  "education": [
+    "Bachelor of Technology (B.Tech) in Computer Science Engineering",
+    "School For Excellence, Jabalpur"
+  ],
+  "internships": [
+    "ShareBite - Worked on backend development tasks",
+    "TechnoHacks Solutions Pvt. Ltd - Assisted in Java and Spring Boot projects"
+  ],
+  "achievements": [
+    "NPTEL Java Certification",
+    "Infosys Springboard Training",
+    "Full Stack Bootcamp Participation"
+  ],
+  "objectives": [
+    "To secure a challenging position in a reputable organization where I can leverage my technical skills in Java, Spring Boot, and full-stack development.",
+    "To contribute effectively to real-world projects while continuously learning and enhancing my backend development expertise.",
+    "To build resume-ready projects and gain practical experience that prepares me for professional opportunities."
+  ]
+}
